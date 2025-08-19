@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - DJ Eksteen Photography</title>
+    <meta name="description" content="Explore our portfolio of lifestyle and wedding photography. Filter by category to find the perfect style for your special moments.">
+    <link rel="canonical" href="https://djeksteenphotography.com/portfolio">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Portfolio - DJ Eksteen Photography">
+    <meta property="og:description" content="Explore our portfolio of lifestyle and wedding photography. Filter by category to find the perfect style for your special moments.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://djeksteenphotography.com/portfolio">
+    <meta property="og:image" content="https://source.unsplash.com/1200x630/?photography,portfolio&sig=og">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Portfolio - DJ Eksteen Photography">
+    <meta name="twitter:description" content="Explore our portfolio of lifestyle and wedding photography. Filter by category to find the perfect style for your special moments.">
+    <meta name="twitter:image" content="https://source.unsplash.com/1200x630/?photography,portfolio&sig=twitter">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.svg" alt="DJ Eksteen Photography" width="120" height="40">
+                </a>
+                
+                <nav class="nav" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="portfolio.html" class="nav-link active" aria-current="page">Portfolio</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-controls="mobile-menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+                <li><a href="portfolio.html" class="mobile-nav-link active" aria-current="page">Portfolio</a></li>
+                <li><a href="about.html" class="mobile-nav-link">About</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main">
+        <!-- Portfolio Header -->
+        <section class="portfolio-header">
+            <div class="container">
+                <h1 class="page-title">Portfolio</h1>
+                <p class="page-subtitle">Explore our collection of lifestyle and wedding photography</p>
+                
+                <!-- Filter Pills -->
+                <div class="filter-pills" role="tablist" aria-label="Portfolio categories">
+                    <button class="filter-pill active" data-category="all" role="tab" aria-selected="true" aria-controls="portfolio-gallery">
+                        All
+                    </button>
+                    <button class="filter-pill" data-category="wedding" role="tab" aria-selected="false" aria-controls="portfolio-gallery">
+                        Weddings
+                    </button>
+                    <button class="filter-pill" data-category="lifestyle" role="tab" aria-selected="false" aria-controls="portfolio-gallery">
+                        Lifestyle
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Gallery -->
+        <section class="portfolio-gallery" id="portfolio-gallery" role="tabpanel">
+            <div class="container">
+                <div class="gallery-grid">
+                    <!-- Wedding Images -->
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/800x600/?wedding,couple,ceremony&sig=w1" 
+                             alt="Bride and groom sharing their first kiss at the altar" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">First Kiss</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/800x800/?wedding,rings,ceremony&sig=w2" 
+                             alt="Wedding rings being exchanged during the ceremony" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Ring Exchange</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/600x800/?wedding,bride,portrait&sig=w3" 
+                             alt="Elegant bride portrait in white dress with natural lighting" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Bride Portrait</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/800x600/?wedding,reception,celebration&sig=w4" 
+                             alt="Wedding reception with guests celebrating and dancing" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Reception Joy</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/600x800/?wedding,couple,outdoor&sig=w5" 
+                             alt="Couple portrait outdoors with beautiful natural backdrop" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Outdoor Couple</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/800x600/?wedding,details,flowers&sig=w6" 
+                             alt="Wedding details including floral arrangements and decor" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Wedding Details</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/600x800/?wedding,groom,portrait&sig=w7" 
+                             alt="Handsome groom portrait in formal wedding attire" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Groom Portrait</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/800x600/?wedding,ceremony,outdoor&sig=w8" 
+                             alt="Outdoor wedding ceremony with natural surroundings" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Outdoor Ceremony</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="wedding">
+                        <img src="https://source.unsplash.com/600x800/?wedding,couple,romance&sig=w9" 
+                             alt="Romantic couple moment during wedding day" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Romantic Moment</figcaption>
+                    </figure>
+                    
+                    <!-- Lifestyle Images -->
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/800x600/?lifestyle,portrait,outdoor&sig=l1" 
+                             alt="Natural outdoor lifestyle portrait in golden hour light" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Golden Hour Portrait</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/600x800/?lifestyle,family,outdoor&sig=l2" 
+                             alt="Family lifestyle session outdoors in natural setting" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Family Session</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/800x600/?lifestyle,portrait,indoor&sig=l3" 
+                             alt="Indoor lifestyle portrait with natural window lighting" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Indoor Portrait</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/600x800/?lifestyle,senior,portrait&sig=l4" 
+                             alt="Senior portrait session with modern styling" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Senior Portrait</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/800x600/?lifestyle,engagement,couple&sig=l5" 
+                             alt="Engagement couple session in urban setting" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Engagement Session</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/600x800/?lifestyle,portrait,studio&sig=l6" 
+                             alt="Studio lifestyle portrait with professional lighting" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Studio Portrait</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/800x600/?lifestyle,outdoor,adventure&sig=l7" 
+                             alt="Outdoor adventure lifestyle session in nature" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Adventure Session</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/600x800/?lifestyle,portrait,urban&sig=l8" 
+                             alt="Urban lifestyle portrait in city setting" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Urban Portrait</figcaption>
+                    </figure>
+                    
+                    <figure class="gallery-item" data-category="lifestyle">
+                        <img src="https://source.unsplash.com/800x600/?lifestyle,portrait,beach&sig=l9" 
+                             alt="Beach lifestyle portrait with ocean backdrop" 
+                             loading="lazy" 
+                             class="gallery-image">
+                        <figcaption class="gallery-caption">Beach Portrait</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image lightbox">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Close lightbox">×</button>
+            <button class="lightbox-nav lightbox-prev" aria-label="Previous image">‹</button>
+            <button class="lightbox-nav lightbox-next" aria-label="Next image">›</button>
+            
+            <div class="lightbox-image-container">
+                <img src="" alt="" class="lightbox-image" id="lightbox-image">
+                <div class="lightbox-caption" id="lightbox-caption"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/logo.svg" alt="DJ Eksteen Photography" class="footer-logo" width="100" height="33">
+                    <p class="footer-tagline">Capturing life's precious moments</p>
+                </div>
+                
+                <div class="footer-social">
+                    <h3 class="footer-heading">Connect</h3>
+                    <ul class="social-links">
+                        <li><a href="https://instagram.com/djeksteenphotography" class="social-link" aria-label="Follow on Instagram">Instagram</a></li>
+                        <li><a href="https://wa.me/1234567890" class="social-link" aria-label="Contact on WhatsApp">WhatsApp</a></li>
+                        <li><a href="mailto:hello@djeksteenphotography.com" class="social-link" aria-label="Send email">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 DJ Eksteen Photography. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
